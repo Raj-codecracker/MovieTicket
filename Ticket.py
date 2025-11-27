@@ -1,15 +1,3 @@
-"""
-Simple Movie Ticket Booking (Beginner-friendly)
-
-Features:
-- Predefined movies + showtimes
-- Seat map per show (e.g., 5 rows × 8 columns)
-- Book seats, view bookings, cancel bookings
-- Persist data in JSON files so bookings remain between runs
-
-This is a demo. No real payments — just a simulated confirmation.
-"""
-
 import json
 import os
 import uuid
@@ -269,3 +257,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
